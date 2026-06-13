@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-50: #f0f9ff;
+  --color-brand-100: #e0f2fe;
+  --color-brand-200: #bae6fd;
+  --color-brand-300: #7dd3fc;
+  --color-brand-400: #38bdf8;
+  --color-brand-500: #0ea5e9;
+  --color-brand-600: #0284c7;
+  --color-brand-700: #0369a1;
+  --color-brand-800: #075985;
+  --color-brand-900: #0c4a6e;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-pastel-coral: #fecaca;
+  --color-pastel-mint: #a7f3d0;
+  --color-pastel-lavender: #ddd6fe;
+  --color-pastel-sky: #bae6fd;
+  --color-pastel-peach: #fed7aa;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+.gradient-hero { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 35%, #f0fdf4 70%, #fef3c7 100%); }
+.gradient-brand { background: linear-gradient(135deg, #0284c7 0%, #14b8a6 100%); }
+.glass-card { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.6); }
